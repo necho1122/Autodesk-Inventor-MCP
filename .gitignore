@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+salidas/
+
+# Archivos de Autodesk Inventor
+*.ipt
+*.iam
+*.idw
+*.dwg
+*.ipn
+
+# Copias de seguridad de Autodesk Inventor
+*.bak
+*_OldVersions/
